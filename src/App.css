@@ -1,0 +1,209 @@
+.App {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.nav-tabs .nav-link {
+  color: #495057;
+  border: 1px solid transparent;
+  border-top-left-radius: 0.375rem;
+  border-top-right-radius: 0.375rem;
+}
+
+.nav-tabs .nav-link:hover {
+  border-color: #e9ecef #e9ecef #dee2e6;
+  isolation: isolate;
+}
+
+.nav-tabs .nav-link.active {
+  color: #495057;
+  background-color: #fff;
+  border-color: #dee2e6 #dee2e6 #fff;
+}
+
+.card {
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+  border: 1px solid rgba(0, 0, 0, 0.125);
+}
+
+.card-header {
+  background-color: rgba(0, 0, 0, 0.03);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.125);
+}
+
+.progress {
+  height: 1.5rem;
+}
+
+.badge {
+  font-size: 0.875em;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+}
+
+.bg-primary {
+  background: linear-gradient(135deg, #007bff 0%, #0056b3 100%) !important;
+}
+
+.search-section {
+  background-color: white;
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+.employee-badge {
+  font-size: 1rem;
+  padding: 0.5rem 1rem;
+}
+
+/* Стили для таблицы */
+.table {
+  background-color: white;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+.table th {
+  background-color: #343a40 !important;
+  color: white !important;
+  font-weight: 600;
+  border: none !important;
+  padding: 1rem 0.75rem;
+}
+
+.table th:hover {
+  background-color: #495057 !important;
+}
+
+.table td {
+  padding: 1rem 0.75rem;
+  vertical-align: middle;
+  border-color: #dee2e6;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > td {
+  background-color: rgba(0, 0, 0, 0.02);
+}
+
+.table-hover > tbody > tr:hover > td {
+  background-color: rgba(0, 123, 255, 0.1);
+}
+
+/* Анимации */
+.fade-in {
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .navbar-text {
+    display: none;
+  }
+  
+  .table-responsive {
+    font-size: 0.875rem;
+  }
+  
+  .badge {
+    font-size: 0.75rem;
+  }
+}
+
+/* Улучшения для кнопок */
+.btn-outline-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0.25rem 0.5rem rgba(0, 123, 255, 0.25);
+}
+
+.btn-outline-secondary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0.25rem 0.5rem rgba(108, 117, 125, 0.25);
+}
+
+/* Стили для поиска */
+.input-group-text {
+  background-color: #e9ecef;
+  border-color: #ced4da;
+}
+
+.form-control:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+/* Стили для комментариев */
+.comments-list {
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.comments-list .card {
+  transition: all 0.2s ease-in-out;
+}
+
+.comments-list .card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.border-start {
+  border-left-width: 4px !important;
+}
+
+/* Стили для типов комментариев */
+.comment-performance {
+  border-left-color: var(--bs-success) !important;
+}
+
+.comment-manager {
+  border-left-color: var(--bs-primary) !important;
+}
+
+.comment-hr {
+  border-left-color: var(--bs-warning) !important;
+}
+
+.comment-general {
+  border-left-color: var(--bs-secondary) !important;
+}
+
+/* Стили для бейджей в навигации */
+.nav-link .badge {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+}
+
+/* Плавная прокрутка для списка комментариев */
+.comments-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.comments-list::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.comments-list::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.comments-list::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+} 
